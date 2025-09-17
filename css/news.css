@@ -1,0 +1,38 @@
+body {
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+.image-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.image-row img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+    
+}
+
+article {
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+p { 
+    margin-bottom: 1.5rem;
+}

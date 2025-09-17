@@ -1,0 +1,92 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background-color: #333;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+/* Additional CSS for video section */
+.video-gallery video {
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+.video-gallery h5 {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+
+/* Page-specific colors */
+.homepage {
+    background-color: #f0f8ff;
+}
+
+.politics-page {
+    background-color: #f4cccc;
+}
+
+.sports-page {
+    background-color: #d9ead3;
+}
+
+.health-page {
+    background-color: #fff2cc;
+}
+
+.education-page {
+    background-color: #cfe2f3;
+}
+
+/* Hero Section */
+.hero {
+    padding: 100px 0;
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+}
+
+/* News Section */
+.news .card {
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+
+.news .card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #eaeaea;
+}
+
+footer p {
+    color: #6c757d;
+}
